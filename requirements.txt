@@ -1,0 +1,4 @@
+python-binance
+colorama
+rich
+python-dotenv
